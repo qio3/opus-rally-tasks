@@ -1,6 +1,6 @@
 {
  "units": "m",
- "axes": "x left/right, y ahead, z up, standing, arms 45 degrees down",
+ "axes": "x to the side, y ahead, z up; standing, arms 45 degrees down",
  "joints": {
   "Hips": [
    0.0,
@@ -132,5 +132,6 @@
    0.0194,
    0.0743
   ]
- }
+ },
+ "overall_in_game.glb": "the same man with y up: (x, y, z) here is (x, z, -y) there"
 }
