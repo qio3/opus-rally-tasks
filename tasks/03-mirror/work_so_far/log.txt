@@ -1,0 +1,10 @@
+25.12.2026  Mirrors: no second order to a viewport that already runs, when the size of their pictures changes; pack.py names the start time again
+25.12.2026  Docs of the side mirrors: how they work now, cost, what was checked, what is not done; no upright pictures of plants right before the mirror; dry weather is called dry
+25.12.2026  Side mirrors: after a jump or another camera every picture is a new one until the place is all there, plants several pieces at once; fixed edges of the plants in the mirrors; a node left over at the end; sheets for the owner
+25.12.2026  Side mirrors: numbers that never change are sent once; place of the posts in the mirror worked out and measured
+25.12.2026  Side mirrors: the plants behind the car, 40 m of the road at a time in ordinary MultiMeshes that a worker thread fills; a mirror is drawn again after 20 ms (two in the picture: 55 ms), in between its picture is moved along by its depth
+25.12.2026  Side mirrors: water and dirt of the panes' own simulation on both glasses, one small pane without a wiper: rain that the shell sheds, spray, mud and grass of the front wheels, the ford; mud on the shell
+25.12.2026  Side mirrors: two in the picture take turns, one new picture in every picture of the game
+25.12.2026  Side mirrors: the lists of plants filled by the graphics card taken out (ae49f1d5 keeps them): the driver was reset in the only run with them
+25.12.2026  Side mirrors: lists of plants of their own, behind --mirrorplants: the graphics driver was reset in the only run with them
+25.12.2026  Side mirrors: shell from Tripo, the world behind the car drawn small and laid on convex glass

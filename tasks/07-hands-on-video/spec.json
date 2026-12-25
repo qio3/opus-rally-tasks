@@ -17,7 +17,7 @@
   },
   {
    "name": "moves.csv",
-   "rows": 60,
+   "rows": 40,
    "columns": [
     "clip",
     "t_s",

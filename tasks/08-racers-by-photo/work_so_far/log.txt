@@ -1,0 +1,13 @@
+25.12.2026  Photofit and two docs: line ends as before
+25.12.2026  Photofit: stiff things too (car), example on four pictures, README; bones of the hand looked up in a table
+25.12.2026  docs/driver.md: where the cameras of the clips sit
+25.12.2026  Driver: lining of the helmet outside, poses to try the skeleton; docs/driver.md with sources, measures and what was checked
+25.12.2026  Driver: the same drives before and now picture by picture; room of the sleeves measured against whole belts; credits, plan
+25.12.2026  Driver: bones read in place, an array handed to a function was copied for every point (+0.68 ms); triangles in the order of the vertex cache
+25.12.2026  Driver: forearm of the cloth a little slimmer, as on the onboards; docs of the car and the gloves follow; packed tables
+25.12.2026  Driver: print on the sleeve where the cabin camera sees it; helmet closed from inside when he stands
+25.12.2026  Driver: sleeves lie against belts and seat instead of going through them, measured over random driving
+25.12.2026  Driver: out of the seat he goes by his skeleton: gloves, helmet, HANS and race boots with its bones, light of the open air; pictures of him standing
+25.12.2026  Driver: suit of the film, its poses, bones and light out of the car (44 MB less), HANS and neck a mesh of their own; skeleton with the names and axes of Godot's humanoid profile
+25.12.2026  Driver: the new man sits and drives: his own skin on 26 bones in the vertex shader, sleeves as thick as real ones, light of the cabin carried over from the suit of the film, cloth under belts and HANS
+25.12.2026  Driver: a man of 1.80 m and 80 kg after 92 real ones (MakeHuman, ANSUR II), an overall from Tripo fitted to his bones; the film's suit and the arm of the game in Python for measuring

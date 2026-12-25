@@ -1,0 +1,19 @@
+25.12.2026  Driver: the new man sits and drives: his own skin on 26 bones in the vertex shader, sleeves as thick as real ones, light of the cabin carried over from the suit of the film, cloth under belts and HANS
+25.12.2026  Gloves: thumb over the top beside the index finger, straight, instead of a hook; it goes in front of the rim before a fast turn, not when the spoke comes; it holds the lever over the fingers; no fold standing up on bent finger joints
+25.12.2026  Gloves: the grip follows the anatomy of a hand. Rim across the roots of all four fingers, fingers solved together side by side, thumb with a real saddle joint round the rim or along it, soft web, hem that lies on the sleeve; joints where bones turn, arch of the palm
+24.12.2026  Package: large tables and pictures for the card go into it as zstd, unpacked on all cores from the start of the program: 591 MB -> 340 MB
+23.12.2026  Thumbs keep clear of each other over the top; docs/gloves.md: second set of real frames, sleeve, room, measurements, gaps
+23.12.2026  Low hands lie in line with the arm too; both hands make room where their thumbs come near each other
+23.12.2026  Hands past the top lie in line with the arm, room for the other thumb only where it is near; no finger or lever way is over in one picture
+23.12.2026  Wrists straight at 9 and 3: elbows under the hands as in real onboards; short slim cuff filled by the sleeve
+23.12.2026  docs: the study HANDS.md is back (a file hands.md is the same file on Windows), the gloves are described in gloves.md
+23.12.2026  docs/hands.md: how the gloves, the room between the hands and the paddles work, measurements, gaps; sheet tool
+23.12.2026  Softer suede: folds take half of their light from the shape under them; more room over the top
+23.12.2026  Hands keep room for each other, the paddle finger starts softly and comes back slowly
+23.12.2026  Gloves with five separate fingers: new model, seventeen bones, grips solved on rim, spokes, paddles and lever
+23.12.2026  car: free hand leaves the rim along its palm, no finger through the rim in flight
+23.12.2026  car: hands lie as in the film again, fingers closed round the rim
+22.12.2026  car: a real closed grip for the game: every finger and the thumb lie on the rim, none goes through it, a spoke or another finger
+22.12.2026  car: gloves open without webs, fist 10 mm higher on the lever, a glance at the lever from the eyes, no jump of light at the lever, finger stays back when no blade is in reach
+22.12.2026  car: the driver works the car: hands after docs/HANDS.md, handbrake lever, pedals and boots
+22.12.2026  How real rally drivers move their hands and feet: study with phase curves for the driver

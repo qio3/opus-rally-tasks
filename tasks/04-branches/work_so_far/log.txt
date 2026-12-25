@@ -1,0 +1,46 @@
+25.12.2026  Heather and gorse from photographs on every level; plants' docs, credits and plan
+25.12.2026  Reach of the plants and far woods know the new size of the table of the places again (positions are the same)
+25.12.2026  Trees: near level and cards alike again, dead wood finer and duller; pairs.py steady looks for jumps between pictures
+25.12.2026  Trees: photographs of real spruce branches, bark, dead wood and fern on every level; the same pieces near by, on the cards and in the far pictures; less mirror, more colour of their own, no two trees alike
+25.12.2026  The hard bend: 0.8 m of the new room out of the rock and 0.9 over the gorge, the outer half of the road falls 5 cm outwards, so the river stays in the windscreen
+25.12.2026  The hard bend on the cliff (1427): 1.7 m more road, 1.2 out over the gorge, 0.5 out of the nose of rock; the line stays, everything beside it is carried outwards by one tool (wider.py)
+24.12.2026  Tools: overdraw, triangles and debug views of the plants know the sections
+24.12.2026  Flora: only rows of plants that stand near enough are sorted, no draws where none can be near
+24.12.2026  Flora: trees and bushes drawn in sections, only those that can be seen
+24.12.2026  Near plants: the reach of single leaves follows the load, a bush that stands alone keeps them up to 4 m; rowan with its own hues; docs of near level, anti-aliasing and mist
+24.12.2026  Tests: the inside test waits for the light on the gloves (it counted one of them as the world), lods.py says when it measures nothing
+24.12.2026  Near plants: what brushes the window streaks with the world, cheaper choice of blocks; splashes beside a moving car are smears, no combs
+24.12.2026  Near plants: smooth stems and twigs that turn their width to the viewer, one stalk per ear of grass, heather with its own hues, brightness against the cards fitted again
+24.12.2026  Near plants: the anti-aliasing knows how every blade sways, their grain, needles and thin stalks are no longer washed out; tests drive among the plants (wet.py nearst, nearride, nearseq)
+23.12.2026  Near plants: brightness fitted at plants that stand free, willow leaves in natural size; docs of near level and splashes, credits with licences
+23.12.2026  Near plants: rims of the leaves without the light of the sheet, tool near_look.py
+23.12.2026  Plants: near blocks picked in a second dispatch, finer and coarser sets for twigs, nothing below the edge of door and dash
+23.12.2026  Plants: near level closer in colour to the cards, finer panicles and heather; loose leaves on glass and in the air carry the scanned pictures
+23.12.2026  Plants: the near level drawn in blocks of 16 pieces that a compute pass picks by distance and view, five times fewer corners
+23.12.2026  Plants: near level with single blades, leaves, sprigs and pinnae from scanned pictures, closer than 4 m to the eye
+23.12.2026  Rest is judged by the way a rod has really gone
+22.12.2026  The crown of a broken sapling slides over the car instead of through it; twig cards leave the body, strips are not torn
+22.12.2026  Contact: calm on a standing car, felled stems keep their place, measurements
+22.12.2026  Grass bends in soft arcs: eight rows near by; the crown of a broken trunk falls over
+22.12.2026  Slots: at rest is what does not move, let go sooner the more there are; stems broken by the physics by number of the plant; pieces fly no faster than they are pushed
+22.12.2026  Motion blur: twigs and leaves outside the shell are the world, not the car
+22.12.2026  Contact: all touching places answered by one turn, no faster than the body pushes; fronds keep the side they turn to; tip speeds measured
+22.12.2026  Knocked over trees: the foot goes, the crown falls over the car
+22.12.2026  Felled stems from CarState, one contact tool for sheets, numbers, cut and cost
+22.12.2026  Cards near the car stay flat: one angle to the viewer for all corners; pieces are cut wherever they are
+22.12.2026  Contact code leaner: one matrix per step, early rejects, slots in use only
+22.12.2026  Cards go round the body exactly (separating planes), finer dead twigs
+22.12.2026  Contacts settle, rods wrap round the body, fronds turn over instead of creasing; measurements
+22.12.2026  Hull follows the bow of the glass: no twig over the sun strip
+22.12.2026  Grass lies in the tracks, cost measured
+22.12.2026  Plants near the car bend as rods with memory: compute pass, pivots and bones in the meshes, contact test
+22.12.2026  Water on the glass follows the car: speed, slides, bends, braking, slopes and bumps
+22.12.2026  Flora: sprays turn toward the viewer, last fit of the tones, documentation
+22.12.2026  Flora: real bracken fronds, tones, dead twigs
+22.12.2026  Flora: wood behind the end of the stage, stronger dead twigs, pictures from any place
+22.12.2026  Flora: leaf kinds fitted apart, levels of detail compared
+22.12.2026  Flora: cards turn toward the viewer, denser shoots, second fit of the tones
+22.12.2026  Flora: dithered coverage for temporal AA, light volume checked against the path traced canopy, tones fitted per kind of plant
+22.12.2026  Flora: compute culling with indirect draws, per plant levels of detail, distant views, the film's random numbers
+22.12.2026  Flora: all species, picture pages, light calibrated against the film's own scene
+22.12.2026  Flora: film plants rebuilt as twig cards, places and sky light volume, first shader

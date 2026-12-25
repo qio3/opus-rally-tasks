@@ -1,0 +1,8 @@
+"""python tools/bl.py tools/car/mirror/views.py assets_src/car/mirror/mirror.glb build/mirror/views     the model from eight sides, and its size"""
+import sys, bpy, math, mathutils
+import os; a = sys.argv[sys.argv.index("--") + 1:]; a[1] = os.path.abspath(a[1]); bpy.ops.wm.read_factory_settings(use_empty=True); bpy.ops.import_scene.gltf(filepath=a[0]); O = [o for o in bpy.data.objects if o.type == "MESH"]
+P = [o.matrix_world @ v.co for o in O for v in o.data.vertices]; lo = [min(p[i] for p in P) for i in range(3)]; hi = [max(p[i] for p in P) for i in range(3)]; print("SIZE", [round(x, 4) for x in lo], [round(x, 4) for x in hi], "triangles", sum(len(o.data.polygons) for o in O), [i.name + str(tuple(i.size)) for i in bpy.data.images])
+s = bpy.context.scene; s.render.engine = "BLENDER_WORKBENCH"; s.display.shading.light = "STUDIO"; s.display.shading.color_type = "TEXTURE" if len(a) < 3 else "SINGLE"; s.display.shading.show_cavity = True; s.render.resolution_x = 700; s.render.resolution_y = 600
+c = mathutils.Vector([(lo[i] + hi[i]) / 2 for i in range(3)]); cam = bpy.data.objects.new("c", bpy.data.cameras.new("c")); s.collection.objects.link(cam); s.camera = cam; cam.data.type = "ORTHO"; cam.data.ortho_scale = 1.25 * max(hi[i] - lo[i] for i in range(3))
+for k in range(8):
+    b, e = [(0, 0), (45, 20), (90, 0), (135, 20), (180, 0), (225, 20), (270, 0), (0, 85)][k]; b, e = math.radians(b), math.radians(e); d = mathutils.Vector((math.sin(b) * math.cos(e), -math.cos(b) * math.cos(e), math.sin(e))); cam.location = c + d * 5; cam.rotation_euler = (-d).to_track_quat("-Z", "Y").to_euler(); s.render.filepath = f"{a[1]}/v{k}.png"; bpy.ops.render.render(write_still=True)

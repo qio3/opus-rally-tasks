@@ -1,0 +1,19 @@
+25.12.2026  Gloves: thumb over the top beside the index finger, straight, instead of a hook; it goes in front of the rim before a fast turn, not when the spoke comes; it holds the lever over the fingers; no fold standing up on bent finger joints
+25.12.2026  Gloves: plain knit over the ragged rest of a print beside the little finger, it looked like a hole in every hand over the top
+25.12.2026  Gloves: the grip follows the anatomy of a hand. Rim across the roots of all four fingers, fingers solved together side by side, thumb with a real saddle joint round the rim or along it, soft web, hem that lies on the sleeve; joints where bones turn, arch of the palm
+25.12.2026  Gloves: both hands at twelve places round the rim as pictures, and the owner's position (round.py)
+24.12.2026  Gloves: a thin racing glove instead of the quilted one, brought to the sizes of a real hand (fingers a fifth to a quarter thinner, hand 6 % shorter), ribbed cuff, grips solved anew, 6000 triangles less
+24.12.2026  Car: first gloves and the film's bonnet out of the package, their poses and light too: 53 MB less on the card and on the disk
+24.12.2026  Meshes: triangles in an order that lets the graphics card use a corner again
+23.12.2026  Thumbs keep clear of each other over the top; docs/gloves.md: second set of real frames, sleeve, room, measurements, gaps
+23.12.2026  Low hands lie in line with the arm too; both hands make room where their thumbs come near each other
+23.12.2026  Hands past the top lie in line with the arm, room for the other thumb only where it is near; no finger or lever way is over in one picture
+23.12.2026  Wrist and cuff: final tables, references and measurements in docs/gloves.md
+23.12.2026  Hands lie in line with the arm over the top and at the lever; thumb lets go of the rim without going through it
+23.12.2026  Wrists straight at 9 and 3: elbows under the hands as in real onboards; short slim cuff filled by the sleeve
+23.12.2026  docs: the study HANDS.md is back (a file hands.md is the same file on Windows), the gloves are described in gloves.md
+23.12.2026  docs/hands.md: how the gloves, the room between the hands and the paddles work, measurements, gaps; sheet tool
+23.12.2026  Softer suede: folds take half of their light from the shape under them; more room over the top
+23.12.2026  Gloves lighter and calmer, mark only on the back of the cuff, sheet of both gloves from eight sides
+23.12.2026  Hands keep room for each other, the paddle finger starts softly and comes back slowly
+23.12.2026  Gloves with five separate fingers: new model, seventeen bones, grips solved on rim, spokes, paddles and lever

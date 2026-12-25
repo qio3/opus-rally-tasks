@@ -1,0 +1,32 @@
+25.12.2026  Water off the road: less on the side window that it only brushes along, no lakes on the glass; puddles as full as the rain made them; docs
+25.12.2026  Road, soil, pools, river and bonnet follow the weather: wetness, rings, hits, beads; the nose floods the bonnet
+25.12.2026  Fog as a body in space (one picture for all shaders), clouds in sheets, strokes of lightning: first version, not tuned
+24.12.2026  Rain on the ground without a border: every drop has a last distance of its own, whatever the speed; the dark of the dimples is given back in the mean, so the road is as bright near by as far away; map of where hits are seen
+23.12.2026  Distance: tufts and bushes where the plants beside the road end, turf over the lip instead of a dark pipe, burns wind; far.md
+23.12.2026  Hillsides: stronger humps and cut banks, smaller patches, more crags and stones at the verges, heap of road stone, docs
+23.12.2026  Hillsides of the long stage: relief (hummocks, cut banks, runnels), patches of heather, bracken, straw grass and rushes, boulders, crags, felled edges, fences, pole line, water in ditches
+23.12.2026  Ford: shallow sill (0.33 m at most, 0.25 on average) that falls with the current, road cut through a low gravel bank on both sides instead of a dam; pebbles seen flat are grey; puddles as a table for the physics
+23.12.2026  Waterfall without folds, water that runs over its stones to the pipe, threads of water only where the face is steep, ford washed by the river, verge of the gravel road as dark as the road
+23.12.2026  Long stage: road, verges and water stand in the same haze as the land; gravel road, clay and puddles repainted; earth banks above the river stones; torn front of the splashes; waterfall falls down instead of zigzag; no false shadows under the cut banks
+23.12.2026  Land: fine grain of the rock for the last metres, water where the road really holds it, rings of rain ready for the merge with mod/puddle, docs
+23.12.2026  No drawn pools at the start: they looked like manhole covers, the rings on the wet tarmac are enough
+23.12.2026  Land: one look for hillsides on land, strips and turf, bands blackened by water, check of the rock against the solid line, credits
+23.12.2026  Land: banks of layers with cracks and overhangs, mist in the gorge and clouds on the ridges, threads of water, scans without visible repeat, strips and land joined
+23.12.2026  Land of the long stage, first pass: rock sheets from scans, verges, hillsides, road with its own map and mirror picture
+23.12.2026  Docs: rain on the water as it is now, cost, gaps
+23.12.2026  Pools: at speed they carry the glow of the sky, no pale ring round the shore; check of the verge under the tarmac
+23.12.2026  Rain on every wet road: dark dimples and rings in the bright mirror, pools at the start, no verge through the tarmac
+23.12.2026  Contract of the long stage, exact ground under the wheels beside the old seven surfaces, steeper ramps into the ford
+22.12.2026  Rain on the water: bubbles, measured cost, docs
+22.12.2026  Rain on thin wet tarmac, cheaper film of water, tool for the cost
+22.12.2026  Rain rings in the puddles: waves, crowns, jets and bubbles, pools in the hollows of the tarmac
+22.12.2026  Debris: loose stones are shed to the sides and come to rest, documentation of cost and entries
+22.12.2026  Nothing of the world inside the car: plants give way, the rest is cut at the shell; test for it
+22.12.2026  Ground: measured numbers in the docs
+22.12.2026  Ground: docs, credits, mirror test
+22.12.2026  Ground: quality levels, 16x anisotropy, calmer rim in the distance, unix line ends
+22.12.2026  Ground: verge colour from above, continuation past both ends, mirror cubemap follows the car
+22.12.2026  Ground: no pinholes at the rim, soil and rock sheen
+22.12.2026  Ground: soil sheen, wires, lay-by
+22.12.2026  Ground: roadside objects with baked look, wires, terrain rim
+22.12.2026  Ground: first road, terrain, sky, hills, mirror maps
