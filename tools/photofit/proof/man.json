@@ -1,0 +1,26 @@
+{
+ "subject": "man",
+ "mesh": "man.npz",
+ "points": {
+  "hip_r": {"joint": "RightUpperLeg", "plus": [0, 0, -0.021]},
+  "knee_r": "RightLowerLeg",
+  "ankle_r": "RightFoot",
+  "shoulder_r": "RightUpperArm",
+  "elbow_r": "RightLowerArm",
+  "wrist_r": "RightHand",
+  "knuckle_r": "RightMiddleProximal",
+  "index_r": "RightIndexProximal",
+  "little_r": "RightLittleProximal",
+  "tip_r": {"far": [0.0, 0.45, -0.55], "near": "knuckle_r", "within": 0.13},
+  "heel_r": {"far": [0, -1, -0.8], "near": "ankle_r", "within": 0.12},
+  "toe_r": {"far": [0, 1, 0], "near": "ankle_r", "within": 0.3},
+  "ball_in_r": {"far": [-1, 0, -0.1], "near": "ankle_r", "within": 0.25, "box": [["z", -0.09, -0.03], ["y", 0.05, 0.3]]},
+  "ball_out_r": {"far": [1, 0, -0.1], "near": "ankle_r", "within": 0.25, "box": [["z", -0.09, -0.03], ["y", 0.05, 0.3]]},
+  "ear_r": {"vertex": 5709},
+  "ear_l": {"vertex": 12306},
+  "crown": {"far": [0, 0, 1], "near": "ear_r", "within": 0.3},
+  "chin": {"vertex": 732},
+  "nose": {"vertex": 136},
+  "neck": {"vertex": [1524, 857]}},
+ "bones": {"Spine": "pelvis", "Chest": "chest", "UpperChest": "chest", "Neck": "neck", "Head": "head", "RightShoulder": "collar_r"}
+}

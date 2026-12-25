@@ -1,0 +1,28 @@
+{
+ "files": [
+  {
+   "name": "RESULT.md"
+  },
+  {
+   "name": "mount.glb",
+   "triangles": 1500,
+   "uv": true
+  },
+  {
+   "name": "stump.glb",
+   "triangles": 1500,
+   "uv": true
+  },
+  {
+   "name": "glass_cracked.*",
+   "min": 1024
+  },
+  {
+   "name": "place.json"
+  },
+  {
+   "name": "view_*.jpg",
+   "count": 2
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "files": [
+  {
+   "name": "RESULT.md"
+  },
+  {
+   "name": "boot.glb",
+   "triangles": 12000,
+   "size_mm": {
+    "x": [
+     104,
+     114
+    ],
+    "y": [
+     190,
+     260
+    ],
+    "z": [
+     288,
+     304
+    ]
+   },
+   "uv": true
+  },
+  {
+   "name": "boot_color.*",
+   "min": 2048
+  },
+  {
+   "name": "boot_normal.*",
+   "min": 2048
+  },
+  {
+   "name": "view.jpg"
+  }
+ ]
+}

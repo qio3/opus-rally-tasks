@@ -1,0 +1,29 @@
+{
+ "files": [
+  {
+   "name": "RESULT.md"
+  },
+  {
+   "name": "near_*.wav",
+   "count": 8
+  },
+  {
+   "name": "middle_*.wav",
+   "count": 6
+  },
+  {
+   "name": "far_*.wav",
+   "count": 6
+  },
+  {
+   "name": "sources.csv",
+   "rows": 5,
+   "columns": [
+    "file",
+    "source",
+    "author",
+    "licence"
+   ]
+  }
+ ]
+}

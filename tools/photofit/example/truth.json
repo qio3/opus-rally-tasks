@@ -1,0 +1,202 @@
+{
+"changes": {
+"hand": 1.0269130471052332,
+"foot_w": 0.9090708146113485,
+"foot_l": 0.88,
+"head": 0.972341471063323,
+"thigh": 1.07137995498494,
+"calf": 1.0783566343225086,
+"hips": 0.903474694192596,
+"waist": 0.9866571625291509,
+"uarm": 1.1393713986544258,
+"farm": 1.0043956631656508,
+"uarm_l": 0.9596997070162193,
+"farm_l": 0.88,
+"thigh_l": 1.0303581638965036,
+"shank_l": 1.0721360024694127,
+"shoulders": 1.0318780507663892,
+"neck": 0.9180880194051111,
+"head_forward_mm": -5.821039680696654
+},
+"seed": 153502640161429,
+"subject": "man",
+"size": 1.8372940211272897,
+"params": {
+"hip_w": 0.2256670696810731,
+"thigh": 0.4550498643331825,
+"shank": 0.48228671606184464,
+"ankle_h": 0.062192146755193536,
+"foot_len": 0.22615156175717502,
+"foot_w": 0.09253792507931663,
+"ball": 0.16619507790001814,
+"toe_in": 0.031271523031567244,
+"heel": 0.048449033094665625,
+"trunk": 0.5549515512671143,
+"shoulder_drop": 0.08080014899663793,
+"shoulder_w": 0.3992449343459171,
+"neck_y": 0.002561025720369415,
+"neck_len": 0.14746960651947802,
+"head_fwd": 0.012906400904849437,
+"head_up": 0.13200609850567446,
+"chin_dn": 0.08905941160086939,
+"chin_y": 0.08645686995111712,
+"nose_y": 0.09750043454465862,
+"ear_w": 0.14343168382345756,
+"uarm": 0.287909916131647,
+"forearm": 0.23760001669702455,
+"palm": 0.11967388929016722,
+"finger": 0.10177414725654092,
+"head_w": 0.14717555427965667,
+"head_d": 0.20195979091921706,
+"neck_w": 0.13808088266485527,
+"neck_d": 0.10824688976103827,
+"chest_w": 0.3702701199016515,
+"chest_d": 0.2507769537133399,
+"waist_w": 0.2941838492395569,
+"waist_d": 0.2045175051084351,
+"hips_w": 0.3353333243776848,
+"hips_d": 0.21568113161050978,
+"thigh_hi_w": 0.1932860947203382,
+"thigh_hi_d": 0.20819525951449902,
+"thigh_mid_w": 0.1749658136905694,
+"thigh_mid_d": 0.18329426141220112,
+"knee_w": 0.10845987181691893,
+"knee_d": 0.1260102479716439,
+"calf_w": 0.1321640046012835,
+"calf_d": 0.13249381951151973,
+"ankle_w": 0.0549889694093978,
+"ankle_d": 0.09067999336891604,
+"uarm_w": 0.11071541342475011,
+"uarm_d": 0.12650199960683006,
+"farm_w": 0.09637828058726125,
+"farm_d": 0.0925957094902751,
+"wrist_t": 0.04710675156954298,
+"wrist_w": 0.058359058775554654,
+"hand_t": 0.04568004441475476,
+"hand_w": 0.09656789156730286
+},
+"measures": {
+"head: chin to crown": 0.22106551010654385,
+"head: breadth": 0.14717555427965667,
+"head: front to back": 0.20195979091921706,
+"head: ear to ear": 0.14343168382345756,
+"head: face in front of the ear": 0.09750043454465862,
+"neck: base to ear": 0.14746960651947802,
+"neck: girth": 0.3883510205253818,
+"trunk: hip joints to neck base": 0.5549515512671143,
+"trunk: shoulder joint to shoulder joint": 0.3992449343459171,
+"trunk: chest breadth": 0.3702701199016515,
+"trunk: chest depth": 0.2507769537133399,
+"trunk: waist breadth": 0.2941838492395569,
+"trunk: waist depth": 0.2045175051084351,
+"hips: breadth": 0.3353333243776848,
+"hips: depth": 0.21568113161050978,
+"hips: joint to joint": 0.2256670696810731,
+"arm: shoulder joint to elbow": 0.287909916131647,
+"arm: upper arm girth": 0.3730329178205254,
+"arm: elbow to wrist": 0.23760001669702455,
+"arm: forearm girth": 0.29686938276089725,
+"arm: wrist girth": 0.16613708872302185,
+"hand: length": 0.22144803654670814,
+"hand: wrist to knuckle": 0.11967388929016722,
+"hand: breadth over the knuckles": 0.09656789156730286,
+"hand: thickness": 0.04568004441475476,
+"leg: hip joint to knee": 0.4550498643331825,
+"leg: thigh girth, top": 0.6308628760745152,
+"leg: thigh girth, middle": 0.5628296433840606,
+"leg: knee girth": 0.36882085957626126,
+"leg: knee to ankle": 0.48228671606184464,
+"leg: calf girth": 0.41572369937846654,
+"leg: ankle girth": 0.23226333765910184,
+"foot: length": 0.22615156175717502,
+"foot: breadth": 0.09253792507931663,
+"foot: heel to ball": 0.16619507790001814,
+"foot: ankle above the sole": 0.062192146755193536,
+"head: ears in front of the line hips - shoulders": 0.01621434850639062,
+"head: ears above the shoulder joints": 0.22247166393017234,
+"neck: its base above the shoulder joints": 0.07474125337182495
+},
+"miss": 0.0019511935718732104,
+"photos": [
+{
+"posture": {
+"head: ears in front of the line hips - shoulders": 0.028073638602645862,
+"head: ears above the shoulder joints": 0.21320874004996815,
+"neck: its base above the shoulder joints": 0.068119984066971
+},
+"lens_mm": 32.06449921615237,
+"distance": 1.956739252335058,
+"marks": {}
+},
+{
+"posture": {
+"head: ears in front of the line hips - shoulders": 0.012669242086549999,
+"head: ears above the shoulder joints": 0.2149061965013856,
+"neck: its base above the shoulder joints": 0.06473756633995294
+},
+"lens_mm": 49.6456682829252,
+"distance": 3.005933963216029,
+"marks": {}
+},
+{
+"posture": {
+"head: ears in front of the line hips - shoulders": 0.05045209082898601,
+"head: ears above the shoulder joints": 0.20374797327497235,
+"neck: its base above the shoulder joints": 0.06949069771724824
+},
+"lens_mm": 81.6721839200421,
+"distance": 4.9352988255458925,
+"marks": {}
+},
+{
+"posture": {
+"head: ears in front of the line hips - shoulders": 0.02914968302649861,
+"head: ears above the shoulder joints": 0.21933751642878332,
+"neck: its base above the shoulder joints": 0.07203483207908994
+},
+"lens_mm": 127.71363994526536,
+"distance": 7.540584596535535,
+"marks": {}
+},
+{
+"posture": {
+"head: ears in front of the line hips - shoulders": 0.03160145974299166,
+"head: ears above the shoulder joints": 0.21145240768856935,
+"neck: its base above the shoulder joints": 0.06814755214487933
+},
+"lens_mm": 35.6642189695401,
+"distance": 1.703145381852323,
+"marks": {}
+},
+{
+"posture": {
+"head: ears in front of the line hips - shoulders": 0.036297904602136714,
+"head: ears above the shoulder joints": 0.21849963358972072,
+"neck: its base above the shoulder joints": 0.07514380339357825
+},
+"lens_mm": 25.6157885059004,
+"distance": 1.4747712192650184,
+"marks": {}
+},
+{
+"posture": {
+"head: ears in front of the line hips - shoulders": -0.015085866460734836,
+"head: ears above the shoulder joints": 0.21236998168895707,
+"neck: its base above the shoulder joints": 0.06004679105825709
+},
+"lens_mm": 59.77667879070498,
+"distance": 3.70006716086094,
+"marks": {}
+},
+{
+"posture": {
+"head: ears in front of the line hips - shoulders": 0.01728720981218507,
+"head: ears above the shoulder joints": 0.2075944277329829,
+"neck: its base above the shoulder joints": 0.05988195352928695
+},
+"lens_mm": 65.39785232886011,
+"distance": 3.913924902133821,
+"marks": {}
+}
+]
+}

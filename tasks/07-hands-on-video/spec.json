@@ -1,0 +1,44 @@
+{
+ "files": [
+  {
+   "name": "RESULT.md"
+  },
+  {
+   "name": "clips.csv",
+   "rows": 5,
+   "columns": [
+    "clip",
+    "url",
+    "from_s",
+    "to_s",
+    "camera",
+    "fps"
+   ]
+  },
+  {
+   "name": "moves.csv",
+   "rows": 60,
+   "columns": [
+    "clip",
+    "t_s",
+    "wheel_deg",
+    "hand",
+    "part",
+    "from",
+    "to",
+    "duration_s"
+   ]
+  },
+  {
+   "name": "summary.csv",
+   "rows": 12,
+   "columns": [
+    "what",
+    "median",
+    "low",
+    "high",
+    "count"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "files": [
+  {
+   "name": "RESULT.md"
+  },
+  {
+   "name": "branches/*.glb",
+   "count": 12,
+   "triangles": 600,
+   "uv": true
+  },
+  {
+   "name": "bark_*.*",
+   "count": 2,
+   "min": 1024
+  },
+  {
+   "name": "branches.csv",
+   "rows": 12,
+   "columns": [
+    "file",
+    "species",
+    "length_mm",
+    "root_mm",
+    "tip_mm",
+    "sag_deg"
+   ]
+  },
+  {
+   "name": "view.jpg"
+  }
+ ]
+}

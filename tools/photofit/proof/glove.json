@@ -1,0 +1,27 @@
+{
+ "subject": "hand",
+ "mesh": "glove.npz",
+ "points": {
+  "wrist": "Hand",
+  "index_a": "Index0",
+  "index_b": "Index1",
+  "index_c": "Index2",
+  "middle_a": "Middle0",
+  "middle_b": "Middle1",
+  "middle_c": "Middle2",
+  "ring_a": "Ring0",
+  "ring_b": "Ring1",
+  "ring_c": "Ring2",
+  "little_a": "Little0",
+  "little_b": "Little1",
+  "little_c": "Little2",
+  "thumb_a": "Thumb0",
+  "thumb_b": "Thumb1",
+  "thumb_c": "Thumb2",
+  "index_tip": {"far": [-0.158, 0.976, -0.149], "near": "index_c", "within": 0.06, "of": "Index2"},
+  "middle_tip": {"far": [0.003, 0.992, -0.13], "near": "middle_c", "within": 0.06, "of": "Middle2"},
+  "ring_tip": {"far": [0.13, 0.968, -0.216], "near": "ring_c", "within": 0.06, "of": "Ring2"},
+  "little_tip": {"far": [0.338, 0.901, -0.272], "near": "little_c", "within": 0.06, "of": "Little2"},
+  "thumb_tip": {"far": [-0.711, 0.696, -0.103], "near": "thumb_c", "within": 0.06, "of": "Thumb2"}},
+ "bones": {"Cuff": "palm"}
+}

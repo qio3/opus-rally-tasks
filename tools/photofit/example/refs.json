@@ -1,0 +1,29 @@
+{
+ "subject": "man",
+ "photos": [
+  {
+   "name": "p0",
+   "file": "p0.jpg",
+   "url": "own render",
+   "view": "front"
+  },
+  {
+   "name": "p2",
+   "file": "p2.jpg",
+   "url": "own render",
+   "view": "left"
+  },
+  {
+   "name": "p3",
+   "file": "p3.jpg",
+   "url": "own render",
+   "view": "back-left"
+  },
+  {
+   "name": "p7",
+   "file": "p7.jpg",
+   "url": "own render",
+   "view": "front-right"
+  }
+ ]
+}

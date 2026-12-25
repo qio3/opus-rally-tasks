@@ -1,0 +1,33 @@
+{
+ "files": [
+  {
+   "name": "RESULT.md"
+  },
+  {
+   "name": "glove.glb",
+   "triangles": 60000,
+   "uv": true
+  },
+  {
+   "name": "glove_color.*",
+   "min": 2048
+  },
+  {
+   "name": "glove_normal.*",
+   "min": 2048
+  },
+  {
+   "name": "sizes.csv",
+   "rows": 18,
+   "columns": [
+    "measure",
+    "photos",
+    "before",
+    "now"
+   ]
+  },
+  {
+   "name": "view.jpg"
+  }
+ ]
+}

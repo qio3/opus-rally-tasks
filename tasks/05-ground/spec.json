@@ -1,0 +1,46 @@
+{
+ "files": [
+  {
+   "name": "RESULT.md"
+  },
+  {
+   "name": "*/color.*",
+   "count": 7,
+   "min": 2048,
+   "tile": true
+  },
+  {
+   "name": "*/normal.*",
+   "count": 7,
+   "min": 2048,
+   "tile": true
+  },
+  {
+   "name": "*/height.*",
+   "count": 7,
+   "min": 2048,
+   "tile": true
+  },
+  {
+   "name": "*/rough.*",
+   "count": 7,
+   "min": 2048,
+   "tile": true
+  },
+  {
+   "name": "surfaces.csv",
+   "rows": 7,
+   "columns": [
+    "folder",
+    "surface",
+    "metres",
+    "height_mm",
+    "source",
+    "licence"
+   ]
+  },
+  {
+   "name": "sheet.jpg"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+work/
+__pycache__/
+*.blend1
+*.pyc
